@@ -1,0 +1,35 @@
+[gd_scene load_steps=3 format=3 uid="uid://bypjpsvmac7dk"]
+
+[sub_resource type="GDScript" id="GDScript_o2ol5"]
+script/source = "extends StaticBody2D
+
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta):
+	pass
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_am2oi"]
+size = Vector2(61.0021, 165.412)
+
+[node name="Socket" type="StaticBody2D" groups=["dropable"]]
+script = SubResource("GDScript_o2ol5")
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." groups=["dropable"]]
+scale = Vector2(0.297196, 0.109602)
+shape = SubResource("RectangleShape2D_am2oi")
+
+[node name="Panel" type="Panel" parent="."]
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+metadata/_edit_use_anchors_ = true

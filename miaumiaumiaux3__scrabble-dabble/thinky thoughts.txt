@@ -1,0 +1,10 @@
+hello yes this is to keep my head on straight while we dive in, a way to remember what was on my mind last
+
+step 1:
+	make tile socket(s)
+		-> needs to be staticbody2d b/c needs to be a physics body for collision detection (but not characterbody2d because no control, and not rigidbody2d because no physics applied to it)
+	make tile node
+		-> area 2d
+	make 7 drag-drop boxes to put "tile" nodes into
+	summon tile nodes
+	

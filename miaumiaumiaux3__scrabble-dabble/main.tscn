@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://nbw8amu55qh8"]
+
+[ext_resource type="PackedScene" uid="uid://ca5pfjxgi2so3" path="res://tile.tscn" id="1_l7c62"]
+[ext_resource type="PackedScene" uid="uid://bypjpsvmac7dk" path="res://socket.tscn" id="2_qpnn4"]
+
+[node name="Main" type="Node"]
+
+[node name="Socket" parent="." instance=ExtResource("2_qpnn4")]
+position = Vector2(48, 48)
+
+[node name="Socket2" parent="." instance=ExtResource("2_qpnn4")]
+position = Vector2(136, 48)
+
+[node name="Socket3" parent="." instance=ExtResource("2_qpnn4")]
+position = Vector2(48, 136)
+
+[node name="Socket4" parent="." instance=ExtResource("2_qpnn4")]
+position = Vector2(136, 136)
+
+[node name="Tile" parent="." instance=ExtResource("1_l7c62")]
+position = Vector2(160, 288)
